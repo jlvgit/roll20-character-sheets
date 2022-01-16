@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html>
+  <script type="text/worker">
+    $20(".header .tab-button").on("click", (e) => {
+      const tab = e.htmlAttributes["data-tab"];
+
+      $20("div[data-tab]").removeClass("active");
+      $20(`div[data-tab=${tab}]`).addClass("active");
+    });
+
+    on("sheet:opened change:npc_switch", function(event) {
+        getAttrs(["npc_switch"], v => {
+            console.log(v.npc_switch)
+            $20("div[data-tab=settings]").removeClass("active");
+
+            if (v.npc_switch === "3") {
+                $20(".npc").removeClass("hidden");
+                $20(".pc-info, .pc-class, .pc-stats, .pc-modifiers, .pc-inventory, .gm-character, .gm-history").addClass("hidden");
+                $20("div[data-tab=npc]").addClass("active");
+            } else if (v.npc_switch === "2") {
+                $20(".gm-character, .gm-history").removeClass("hidden");
+                $20(".npc, .pc-info, .pc-class, .pc-stats, .pc-modifiers ,.pc-inventory").addClass("hidden");
+                $20("div[data-tab=gm-character]").addClass("active");
+            } else {
+                $20(".pc-info, .pc-class, .pc-stats, .pc-modifiers ,.pc-inventory").removeClass("hidden");
+                $20(".npc, gm-character, .gm-history").addClass("hidden");
+                $20("div[data-tab=pc-info]").addClass("active");
+
+            }
+        });
+    });
+  </script>
+
+  <div class="header">
+    <div class="tab-button active pc-info" data-tab="pc-info">Info</div>
+    <div class="tab-button pc-class" data-tab="pc-class">Class</div>
+    <div class="tab-button pc-stats" data-tab="pc-stats">Stats</div>
+    <div class="tab-button pc-modifiers" data-tab="pc-modifiers">Modifiers</div>
+    <div class="tab-button pc-inventory" data-tab="pc-inventory">Inventory</div>
+    <div class="tab-button hidden npc" data-tab="npc">NPC</div>
+    <div class="tab-button hidden gm-character" data-tab="gm-character">
+      Character
+    </div>
+    <div class="tab-button hidden gm-history" data-tab="gm-history">
+      History
+    </div>
+    <div class="tab-button" data-tab="settings">Settings</div>
+  </div>
+
+  <div class="player-sheet">
+    <!-- Info Tab -->
+    <div class="tab-container" data-tab="pc-info">This is the Info tab!</div>
+
+    <!-- Class Tab -->
+    <div class="tab-container" data-tab="pc-class">This is the Class tab!</div>
+
+    <!--Stats Tab  -->
+    <div class="tab-container" data-tab="pc-stats">This is the Stats tab!</div>
+
+    <!-- Modifiers Tab -->
+    <div class="tab-container" data-tab="pc-modifiers">
+      This is the Modifiers tab!
+    </div>
+
+    <!-- Inventory Tab -->
+    <div class="tab-container" data-tab="pc-inventory">
+      This is the Inventory tab!
+    </div>
+
+    <!-- NPC Tab -->
+    <div class="tab-container" data-tab="npc">This is the NPC tab!</div>
+
+    <!-- GM Character Tab -->
+    <div class="tab-container" data-tab="gm-character">
+      This is the GM Character tab!
+    </div>
+
+    <!-- GM History Tab -->
+    <div class="tab-container" data-tab="gm-history">
+      This is the GM History tab!
+    </div>
+
+    <!-- Settings Tab -->
+    <div class="tab-container" data-tab="settings">
+      This is the Settings tab!
+
+      <div class="charSheetType">
+        <select name="attr_npc_switch" value="1" class="sheet-type-switch">
+          <option value="1" selected="selected" data-i18n="pc">PC</option>
+          <option value="2" data-i18n="gm">GM</option>
+          <option value="3" data-i18n="npc">NPC</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</html>
