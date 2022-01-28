@@ -1,8 +1,8 @@
 {
-    "@{currentStr}":"STR",
-    "@{currentDex}":"DEX",
-    "@{currentInt}":"INT",
-    "@{currentSpi}":"SPI",
+    "@{currentStr}": "STR",
+    "@{currentDex}": "DEX",
+    "@{currentInt}": "INT",
+    "@{currentSpi}": "SPI",
     "abilities": "Abilities",
     "accuracy": "Accuracy",
     "accuracy-check": "accuracy check",
@@ -178,7 +178,7 @@
     "shields-armor": "Shields &amp; Armor",
     "side-job": "Side Job",
     "size": "Size",
-    "skills-list":"condition,delicate-work,dodge,drinking,hard-exercise,initiative,job-knowledge,magic,monster-knowledge,negotiation,perception,search-for-food,sense,stealth",
+    "skills-list": "condition,delicate-work,dodge,drinking,hard-exercise,initiative,job-knowledge,magic,monster-knowledge,negotiation,perception,search-for-food,sense,stealth",
     "species": "Species",
     "spells-music-other": "Spells/Music/Other Abilities",
     "spi": "SPI",
@@ -260,4 +260,4 @@
     "whisper-never": "Never Whisper Rolls",
     "whisper-query": "Query Whisper",
     "white": "White"
-  }
+}
