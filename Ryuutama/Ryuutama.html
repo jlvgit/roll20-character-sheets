@@ -208,25 +208,45 @@
                 <div class="four columns">
                     <label class="header headerLabel checkLabel" data-i18n="type">Type</label>
 
-                    <input type="radio" id="type1-choice-1" name="attr_type1" value="Attack" />
-                    <input type="radio" id="type1-choice-2" name="attr_type1" value="Magic" />
-                    <input type="radio" id="type1-choice-3" name="attr_type1" value="Technical" />
+                    <div class="row segmented-control">
+                        <input type="radio" name="attr_type1" id="type1-choice-1" value="Attack" />
+                        <input type="radio" name="attr_type1" id="type1-choice-2" value="Magic" />
+                        <input type="radio" name="attr_type1" id="type1-choice-3" value="Technical" />
 
-                    <input type="radio" id="type2-choice-1" name="attr_type2" value="Attack" />
+                        <label for="type1-choice-1" aria-label="Attack" data-i18n-aria-label="type-attack">
+                            <span data-i18n="type-attack">Attack</span>
+                        </label>
+                        <label for="type1-choice-2" aria-label="Magic" data-i18n-aria-label="type-magic">
+                            <span data-i18n="type-magic">Magic</span>
+                        </label>
+                        <label for="type1-choice-3" aria-label="Technical" data-i18n-aria-label="type-technical">
+                            <span data-i18n="type-technical">Technical</span>
+                        </label>
+                    </div>
+
+                    <div class="row segmented-control">
+                        <input type="radio" name="attr_type2" id="type2-choice-1" value="Attack" />
+                        <input type="radio" name="attr_type2" id="type2-choice-2" value="Magic" />
+                        <input type="radio" name="attr_type2" id="type2-choice-3" value="Technical" />
+
+                        <label for="type2-choice-1" aria-label="Attack" data-i18n-aria-label="type-attack">
+                            <span data-i18n="type-attack">Attack</span>
+                        </label>
+                        <label for="type2-choice-2" aria-label="Magic" data-i18n-aria-label="type-magic">
+                            <span data-i18n="type-magic">Magic</span>
+                        </label>
+                        <label for="type2-choice-3" aria-label="Technical" data-i18n-aria-label="type-technical">
+                            <span data-i18n="type-technical">Technical</span>
+                        </label>
+                    </div>
+
+                    <!-- <input type="radio" id="type1-choice-1" name="attr_type1" value="Attack" />
+                    <input type="radio" id="type1-choice-2" name="attr_type1" value="Magic" />
+                    <input type="radio" id="type1-choice-3" name="attr_type1" value="Technical" /> -->
+
+                    <!-- <input type="radio" id="type2-choice-1" name="attr_type2" value="Attack" />
                     <input type="radio" id="type2-choice-2" name="attr_type2" value="Magic" />
                     <input type="radio" id="type2-choice-3" name="attr_type2" value="Technical" />
-
-                    <div class="row">
-                        <div class="four columns">
-                            <label for="type1-choice-1" class="button type-button">Attack</label>
-                        </div>
-                        <div class="four columns">
-                            <label for="type1-choice-2" class="button type-button">Magic</label>
-                        </div>
-                        <div class="four columns">
-                            <label for="type1-choice-3" class="button type-button">Technical</label>
-                        </div>
-                    </div>
 
                     <div class="row">
                         <div class="four columns">
@@ -238,82 +258,66 @@
                         <div class="four columns">
                             <label for="type2-choice-3" class="button type-button">Technical</label>
                         </div>
-                    </div>
+                    </div> -->
                 </div>
 
                 <div class="four columns seasons">
                     <label class="header headerLabel" data-i18n="season">Season</label>
 
-                    <div class="row">
+                    <div class="season-row">
                         <input type="radio" id="season1-choice-1" name="attr_season1" value="" />
 
-                        <div class="two columns">
-                            <input type="radio" id="season1-choice-2" name="attr_season1" value="Spring" />
-                            <label for="season1-choice-2" title="Spring" data-i18n-title="season-spring">
-                                <img class="icon icon-small season-icon" src="https://i.imgur.com/5004zLn.png" alt="Spring Icon" />
-                            </label>
-                        </div>
+                        <input type="radio" id="season1-choice-2" name="attr_season1" value="Spring" />
+                        <label class="season-choice" for="season1-choice-2" title="Spring" data-i18n-title="season-spring">
+                            <img class="icon icon-small season-icon" src="https://i.imgur.com/5004zLn.png" alt="Spring Icon" />
+                        </label>
 
-                        <div class="two columns">
-                            <input type="radio" id="season1-choice-3" name="attr_season1" value="Summer" />
-                            <label for="season1-choice-3" title="Summer" data-i18n-title="season-summer">
-                                <img class="icon icon-small season-icon" src="https://icon-library.com/images/sunny-icon-png/sunny-icon-png-15.jpg" alt="Summer Icon"
-                            /></label>
-                        </div>
+                        <input type="radio" id="season1-choice-3" name="attr_season1" value="Summer" />
+                        <label class="season-choice" for="season1-choice-3" title="Summer" data-i18n-title="season-summer">
+                            <img class="icon icon-small season-icon" src="https://icon-library.com/images/sunny-icon-png/sunny-icon-png-15.jpg" alt="Summer Icon"
+                        /></label>
 
-                        <div class="two columns">
-                            <input type="radio" id="season1-choice-4" name="attr_season1" value="Fall" />
-                            <label for="season1-choice-4" title="Fall" data-i18n-title="season-fall">
-                                <img class="icon icon-small season-icon" src="https://i.imgur.com/E0RNZCf.png" alt="Fall icon" />
-                            </label>
-                        </div>
+                        <input type="radio" id="season1-choice-4" name="attr_season1" value="Fall" />
+                        <label class="season-choice" for="season1-choice-4" title="Fall" data-i18n-title="season-fall">
+                            <img class="icon icon-small season-icon" src="https://i.imgur.com/E0RNZCf.png" alt="Fall icon" />
+                        </label>
 
-                        <div class="two columns">
-                            <input type="radio" id="season1-choice-5" name="attr_season1" value="Winter" />
-                            <label for="season1-choice-5" title="Winter" data-i18n-title="season-winter">
-                                <img class="icon icon-small season-icon" src="https://cdn.icon-icons.com/icons2/1704/PNG/512/winter_112233.png" alt="Winter Icon" />
-                            </label>
-                        </div>
+                        <input type="radio" id="season1-choice-5" name="attr_season1" value="Winter" />
+                        <label class="season-choice" for="season1-choice-5" title="Winter" data-i18n-title="season-winter">
+                            <img class="icon icon-small season-icon" src="https://cdn.icon-icons.com/icons2/1704/PNG/512/winter_112233.png" alt="Winter Icon" />
+                        </label>
 
-                        <div class="two columns">
-                            <label for="season1-choice-1">
-                                <span class="pictos">r</span>
-                            </label>
-                        </div>
+                        <label for="season1-choice-1">
+                            <span class="pictos">r</span>
+                        </label>
                     </div>
 
-                    <div class="row">
+                    <div class="season-row">
                         <input type="radio" id="season2-choice-1" name="attr_season2" value="" />
 
-                        <div class="two columns">
-                            <input type="radio" id="season2-choice-2" name="attr_season2" value="Spring" />
-                            <label for="season2-choice-2" title="Spring" data-i18n-title="season-spring">
-                                <img class="icon icon-small season-icon" src="https://i.imgur.com/5004zLn.png" alt="Spring Icon" />
-                            </label>
-                        </div>
-                        <div class="two columns">
-                            <input type="radio" id="season2-choice-3" name="attr_season2" value="Summer" />
-                            <label for="season2-choice-3" title="Summer" data-i18n-title="season-summer">
-                                <img class="icon icon-small season-icon" src="https://icon-library.com/images/sunny-icon-png/sunny-icon-png-15.jpg" alt="Summer Icon"
-                            /></label>
-                        </div>
-                        <div class="two columns">
-                            <input type="radio" id="season2-choice-4" name="attr_season2" value="Fall" />
-                            <label for="season2-choice-4" title="Fall" data-i18n-title="season-fall">
-                                <img class="icon icon-small season-icon" src="https://i.imgur.com/E0RNZCf.png" alt="Fall icon" />
-                            </label>
-                        </div>
-                        <div class="two columns">
-                            <input type="radio" id="season2-choice-5" name="attr_season2" value="Winter" />
-                            <label for="season2-choice-5" title="Winter" data-i18n-title="season-winter">
-                                <img class="icon icon-small season-icon" src="https://cdn.icon-icons.com/icons2/1704/PNG/512/winter_112233.png" alt="Winter Icon" />
-                            </label>
-                        </div>
-                        <div class="two columns">
-                            <label for="season2-choice-1">
-                                <span class="pictos">r</span>
-                            </label>
-                        </div>
+                        <input type="radio" id="season2-choice-2" name="attr_season2" value="Spring" />
+                        <label class="season-choice" for="season2-choice-2" title="Spring" data-i18n-title="season-spring">
+                            <img class="icon icon-small season-icon" src="https://i.imgur.com/5004zLn.png" alt="Spring Icon" />
+                        </label>
+
+                        <input type="radio" id="season2-choice-3" name="attr_season2" value="Summer" />
+                        <label class="season-choice" for="season2-choice-3" title="Summer" data-i18n-title="season-summer">
+                            <img class="icon icon-small season-icon" src="https://icon-library.com/images/sunny-icon-png/sunny-icon-png-15.jpg" alt="Summer Icon"
+                        /></label>
+
+                        <input type="radio" id="season2-choice-4" name="attr_season2" value="Fall" />
+                        <label class="season-choice" for="season2-choice-4" title="Fall" data-i18n-title="season-fall">
+                            <img class="icon icon-small season-icon" src="https://i.imgur.com/E0RNZCf.png" alt="Fall icon" />
+                        </label>
+
+                        <input type="radio" id="season2-choice-5" name="attr_season2" value="Winter" />
+                        <label class="season-choice" for="season2-choice-5" title="Winter" data-i18n-title="season-winter">
+                            <img class="icon icon-small season-icon" src="https://cdn.icon-icons.com/icons2/1704/PNG/512/winter_112233.png" alt="Winter Icon" />
+                        </label>
+
+                        <label for="season2-choice-1">
+                            <span class="pictos">r</span>
+                        </label>
                     </div>
                 </div>
             </div>
@@ -738,9 +742,15 @@
                 <input type="radio" name="sc-1" id="sc-5-1-2" />
                 <input type="radio" name="sc-1" id="sc-5-1-3" />
 
-                <label for="sc-5-1-1" data-i18n-data-value="type-attack" data-value="Attack">Attack</label>
-                <label for="sc-5-1-2" data-value="Magic" data-i18n-data-value="type-magic">Magic</label>
-                <label for="sc-5-1-3" data-value="Technical" data-i18n-data-value="type-technical">Technical</label>
+                <label for="sc-5-1-1" data-i18n-aria-label="type-attack" aria-label="Attack">
+                    <span data-i18n="type-attack">Attack</span>
+                </label>
+                <label for="sc-5-1-2" aria-label="Magic" data-i18n-aria-label="type-magic">
+                    <span data-i18n="type-magic">Magic</span>
+                </label>
+                <label for="sc-5-1-3" aria-label="Technical" data-i18n-aria-label="type-technical">
+                    <span data-i18n="type-technical">Technical</span>
+                </label>
             </div>
         </div>
     </div>

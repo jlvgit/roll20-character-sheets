@@ -1,11 +1,9 @@
-/* Season
-============================= */
 .seasons input[type="radio"] {
     display: none;
 }
 
-.seaon-choice {
-    border: 2px solid #1597ff;
+label.season-choice {
+    padding: 0;
 }
 
 #season1-choice-2:checked + label,
@@ -28,4 +26,10 @@
 .type-button {
     text-transform: none;
     padding: 5px;
+}
+
+.season-row {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
 }
