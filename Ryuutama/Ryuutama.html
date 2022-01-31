@@ -28,24 +28,6 @@
                 }
             });
         });
-
-        on("change:initialMastery", function(event) {
-            const weaponValuesToText = [
-                getTranslationByKey("weapon-lightblade"),
-                getTranslationByKey("weapon-blade"),
-                getTranslationByKey("weapon-polearm"),
-                getTranslationByKey("weapon-axe"),
-                getTranslationByKey("weapon-bow"),
-                getTranslationByKey("weapon-unarmed")
-            ]
-
-            console.log(weaponValuesToText)
-            getAttrs(["initialMastery", "initialMasteryText"], function(values) {
-                setAttrs({
-                    initialMasteryText: weaponValuesToText[parseInt(values.initialMastery)-1]
-                });
-            });
-        });
     </script>
 
     <!-- Hidden Fields -->
@@ -239,26 +221,6 @@
                             <span data-i18n="type-technical">Technical</span>
                         </label>
                     </div>
-
-                    <!-- <input type="radio" id="type1-choice-1" name="attr_type1" value="Attack" />
-                    <input type="radio" id="type1-choice-2" name="attr_type1" value="Magic" />
-                    <input type="radio" id="type1-choice-3" name="attr_type1" value="Technical" /> -->
-
-                    <!-- <input type="radio" id="type2-choice-1" name="attr_type2" value="Attack" />
-                    <input type="radio" id="type2-choice-2" name="attr_type2" value="Magic" />
-                    <input type="radio" id="type2-choice-3" name="attr_type2" value="Technical" />
-
-                    <div class="row">
-                        <div class="four columns">
-                            <label for="type2-choice-1" class="button type-button">Attack</label>
-                        </div>
-                        <div class="four columns">
-                            <label for="type2-choice-2" class="button type-button">Magic</label>
-                        </div>
-                        <div class="four columns">
-                            <label for="type2-choice-3" class="button type-button">Technical</label>
-                        </div>
-                    </div> -->
                 </div>
 
                 <div class="four columns seasons">
@@ -325,27 +287,36 @@
             <hr />
 
             <label class="header headerLabel checkLabel" data-i18n="mastered-weapons">Mastered Weapons</label>
+            <!-- <span class="pictos" title="Select initial weapon mastery" data-i18n-title="weaponmastery-initial">i</span> -->
+            <!-- <div data-i18n="weaponmastery-initial">Select initial weapon mastery:</div> -->
+
             <div class="weapon-masteries row">
-                <div class="two columns">
-                    <!-- <span class="pictos" title="Select initial weapon mastery" data-i18n-title="weaponmastery-initial">i</span> -->
-                    <!-- <div data-i18n="weaponmastery-initial">Select initial weapon mastery:</div> -->
+                <div class="segmented-control">
+                    <input class="hidden" type="radio" id="initial-weapon-choice-1" name="attr_initialMastery" value="1" />
+                    <input class="hidden" type="radio" id="initial-weapon-choice-2" name="attr_initialMastery" value="2" />
+                    <input class="hidden" type="radio" id="initial-weapon-choice-3" name="attr_initialMastery" value="3" />
+                    <input class="hidden" type="radio" id="initial-weapon-choice-4" name="attr_initialMastery" value="4" />
+                    <input class="hidden" type="radio" id="initial-weapon-choice-5" name="attr_initialMastery" value="5" />
+                    <input class="hidden" type="radio" id="initial-weapon-choice-6" name="attr_initialMastery" value="6" />
 
-                    <details>
-                        <summary><span class="option" name="attr_initialMasteryText"></span></summary>
-                        <input type="radio" class="weapon-choice-1" id="initial-weapon-choice-1" name="attr_initialMastery" value="1" title="Light Blade" checked />
-                        <input type="radio" class="weapon-choice-2" id="initial-weapon-choice-2" name="attr_initialMastery" value="2" title="Blade" />
-                        <input type="radio" class="weapon-choice-3" id="initial-weapon-choice-3" name="attr_initialMastery" value="3" title="Polearm" />
-                        <input type="radio" class="weapon-choice-4" id="initial-weapon-choice-4" name="attr_initialMastery" value="4" title="Axe" />
-                        <input type="radio" class="weapon-choice-5" id="initial-weapon-choice-5" name="attr_initialMastery" value="5" title="Bow" />
-                        <input type="radio" class="weapon-choice-6" id="initial-weapon-choice-6" name="attr_initialMastery" value="6" title="Unarmed" />
-
-                        <label class="weapon-choice-2 option" for="initial-weapon-choice-2" data-i18n="weapon-blade">Blade</label>
-                        <label class="weapon-choice-3 option" for="initial-weapon-choice-3" data-i18n="weapon-polearm">Polearm</label>
-                        <label class="weapon-choice-5 option" for="initial-weapon-choice-5" data-i18n="weapon-bow">Bow</label>
-                        <label class="weapon-choice-1 option" for="initial-weapon-choice-1" data-i18n="weapon-lightblade">Light Blade</label>
-                        <label class="weapon-choice-4 option" for="initial-weapon-choice-4" data-i18n="weapon-axe">Axe</label>
-                        <label class="weapon-choice-6 option" for="initial-weapon-choice-6" data-i18n="weapon-unarmed">Unarmed</label>
-                    </details>
+                    <label for="initial-weapon-choice-2" aria-label="Blade" data-i18n-aria-label="weapon-blade">
+                        <span data-i18n="weapon-blade">Blade</span>
+                    </label>
+                    <label for="initial-weapon-choice-3" aria-label="Polearm" data-i18n-aria-label="weapon-polearm">
+                        <span data-i18n="weapon-polearm">Polearm</span>
+                    </label>
+                    <label for="initial-weapon-choice-5" aria-label="Bow" data-i18n-aria-label="weapon-bow">
+                        <span data-i18n="weapon-bow">Bow</span>
+                    </label>
+                    <label for="initial-weapon-choice-1" aria-label="Light Blade" data-i18n-aria-label="weapon-lightblade">
+                        <span data-i18n="weapon-lightblade">Light Blade</span>
+                    </label>
+                    <label for="initial-weapon-choice-4" aria-label="Axe" data-i18n-aria-label="weapon-axe">
+                        <span data-i18n="weapon-axe">Axe</span>
+                    </label>
+                    <label for="initial-weapon-choice-6" aria-label="Unarmed" data-i18n-aria-label="weapon-unarmed">
+                        <span data-i18n="weapon-unarmed">Unarmed</span>
+                    </label>
                 </div>
 
                 <input type="checkbox" class="hidden hider" name="attr_showAttackTypeMastery" value="1" />
