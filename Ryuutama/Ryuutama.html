@@ -155,7 +155,7 @@
         <!-- Class Tab -->
         <div class="tab-container" data-tab="pc-class">
             <div class="row">
-                <div class="four columns">
+                <div class="one-third column">
                     <label class="header headerLabel" data-i18n="class">Class</label>
 
                     <select name="attr_class1" class="charoptions" data-i18n-list="class-list">
@@ -187,43 +187,41 @@
                     <input type="text" name="attr_class2Other" class="classOtherinput" placeholder="If other, type class name here" data-i18n-placeholder="class-other-ph" />
                 </div>
 
-                <div class="four columns">
+                <div class="one-third column">
                     <label class="header headerLabel checkLabel" data-i18n="type">Type</label>
 
-                    <div class="row segmented-control">
-                        <input type="radio" name="attr_type1" id="type1-choice-1" value="Attack" />
-                        <input type="radio" name="attr_type1" id="type1-choice-2" value="Magic" />
-                        <input type="radio" name="attr_type1" id="type1-choice-3" value="Technical" />
-
-                        <label for="type1-choice-1" aria-label="Attack" data-i18n-aria-label="type-attack">
-                            <span data-i18n="type-attack">Attack</span>
-                        </label>
-                        <label for="type1-choice-2" aria-label="Magic" data-i18n-aria-label="type-magic">
-                            <span data-i18n="type-magic">Magic</span>
-                        </label>
-                        <label for="type1-choice-3" aria-label="Technical" data-i18n-aria-label="type-technical">
-                            <span data-i18n="type-technical">Technical</span>
-                        </label>
+                    <div class="row segmented-control sc-zoom">
+                        <div class="one-third column segmented-control-btn">
+                            <input class="hidden" type="radio" name="attr_type1" id="type1-choice-1" value="Attack" />
+                            <label for="type1-choice-1" aria-label="Attack" data-i18n-aria-label="type-attack" data-i18n="type-attack"> Attack </label>
+                        </div>
+                        <div class="one-third column segmented-control-btn">
+                            <input class="hidden" type="radio" name="attr_type1" id="type1-choice-2" value="Magic" />
+                            <label for="type1-choice-2" aria-label="Magic" data-i18n-aria-label="type-magic" data-i18n="type-magic"> Magic </label>
+                        </div>
+                        <div class="one-third column segmented-control-btn">
+                            <input class="hidden" type="radio" name="attr_type1" id="type1-choice-3" value="Technical" />
+                            <label for="type1-choice-3" aria-label="Technical" data-i18n-aria-label="type-technical" data-i18n="type-technical"> Technical </label>
+                        </div>
                     </div>
 
-                    <div class="row segmented-control">
-                        <input type="radio" name="attr_type2" id="type2-choice-1" value="Attack" />
-                        <input type="radio" name="attr_type2" id="type2-choice-2" value="Magic" />
-                        <input type="radio" name="attr_type2" id="type2-choice-3" value="Technical" />
-
-                        <label for="type2-choice-1" aria-label="Attack" data-i18n-aria-label="type-attack">
-                            <span data-i18n="type-attack">Attack</span>
-                        </label>
-                        <label for="type2-choice-2" aria-label="Magic" data-i18n-aria-label="type-magic">
-                            <span data-i18n="type-magic">Magic</span>
-                        </label>
-                        <label for="type2-choice-3" aria-label="Technical" data-i18n-aria-label="type-technical">
-                            <span data-i18n="type-technical">Technical</span>
-                        </label>
+                    <div class="row segmented-control sc-zoom">
+                        <div class="one-third column segmented-control-btn">
+                            <input class="hidden" type="radio" name="attr_type2" id="type2-choice-1" value="Attack" />
+                            <label for="type2-choice-1" aria-label="Attack" data-i18n-aria-label="type-attack" data-i18n="type-attack">Attack</label>
+                        </div>
+                        <div class="one-third column segmented-control-btn">
+                            <input class="hidden" type="radio" name="attr_type2" id="type2-choice-2" value="Magic" />
+                            <label for="type2-choice-2" aria-label="Magic" data-i18n-aria-label="type-magic" data-i18n="type-magic">Magic</label>
+                        </div>
+                        <div class="one-third column segmented-control-btn">
+                            <input class="hidden" type="radio" name="attr_type2" id="type2-choice-3" value="Technical" />
+                            <label for="type2-choice-3" aria-label="Technical" data-i18n-aria-label="type-technical" data-i18n="type-technical">Technical</label>
+                        </div>
                     </div>
                 </div>
 
-                <div class="four columns seasons">
+                <div class="one-third column seasons">
                     <label class="header headerLabel" data-i18n="season">Season</label>
 
                     <div class="season-row">
@@ -287,113 +285,159 @@
             <hr />
 
             <label class="header headerLabel checkLabel" data-i18n="mastered-weapons">Mastered Weapons</label>
-            <!-- <span class="pictos" title="Select initial weapon mastery" data-i18n-title="weaponmastery-initial">i</span> -->
+            <span class="pictos" title="Select initial weapon mastery" data-i18n-title="weaponmastery-initial">i</span>
             <!-- <div data-i18n="weaponmastery-initial">Select initial weapon mastery:</div> -->
 
-            <div class="weapon-masteries row">
-                <div class="segmented-control">
-                    <input class="hidden" type="radio" id="initial-weapon-choice-1" name="attr_initialMastery" value="1" />
-                    <input class="hidden" type="radio" id="initial-weapon-choice-2" name="attr_initialMastery" value="2" />
-                    <input class="hidden" type="radio" id="initial-weapon-choice-3" name="attr_initialMastery" value="3" />
-                    <input class="hidden" type="radio" id="initial-weapon-choice-4" name="attr_initialMastery" value="4" />
-                    <input class="hidden" type="radio" id="initial-weapon-choice-5" name="attr_initialMastery" value="5" />
-                    <input class="hidden" type="radio" id="initial-weapon-choice-6" name="attr_initialMastery" value="6" />
-
-                    <label for="initial-weapon-choice-2" aria-label="Blade" data-i18n-aria-label="weapon-blade">
-                        <span data-i18n="weapon-blade">Blade</span>
-                    </label>
-                    <label for="initial-weapon-choice-3" aria-label="Polearm" data-i18n-aria-label="weapon-polearm">
-                        <span data-i18n="weapon-polearm">Polearm</span>
-                    </label>
-                    <label for="initial-weapon-choice-5" aria-label="Bow" data-i18n-aria-label="weapon-bow">
-                        <span data-i18n="weapon-bow">Bow</span>
-                    </label>
-                    <label for="initial-weapon-choice-1" aria-label="Light Blade" data-i18n-aria-label="weapon-lightblade">
-                        <span data-i18n="weapon-lightblade">Light Blade</span>
-                    </label>
-                    <label for="initial-weapon-choice-4" aria-label="Axe" data-i18n-aria-label="weapon-axe">
-                        <span data-i18n="weapon-axe">Axe</span>
-                    </label>
-                    <label for="initial-weapon-choice-6" aria-label="Unarmed" data-i18n-aria-label="weapon-unarmed">
-                        <span data-i18n="weapon-unarmed">Unarmed</span>
-                    </label>
+            <div class="weapon-masteries twelve columns">
+                <div class="row">
+                    <div class="segmented-control sc-slide">
+                        <div class="two columns segmented-control-btn">
+                            <input class="hidden" type="radio" id="initial-weapon-choice-2" name="attr_initialMastery" value="2" />
+                            <label for="initial-weapon-choice-2" aria-label="Blade" data-i18n-aria-label="weapon-blade">
+                                <span data-i18n="weapon-blade" title="Blade" data-i18n-title="weapon-blade">Blade</span>
+                            </label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input class="hidden" type="radio" id="initial-weapon-choice-3" name="attr_initialMastery" value="3" />
+                            <label for="initial-weapon-choice-3" aria-label="Polearm" data-i18n-aria-label="weapon-polearm">
+                                <span data-i18n="weapon-polearm" title="Polearm" data-i18n-title="">Polearm</span>
+                            </label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input class="hidden" type="radio" id="initial-weapon-choice-5" name="attr_initialMastery" value="5" />
+                            <label for="initial-weapon-choice-5" aria-label="Bow" data-i18n-aria-label="weapon-bow">
+                                <span data-i18n="weapon-bow" title="Bow" data-i18n-title="">Bow</span>
+                            </label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input class="hidden" type="radio" id="initial-weapon-choice-1" name="attr_initialMastery" value="1" />
+                            <label for="initial-weapon-choice-1" aria-label="Light Blade" data-i18n-aria-label="weapon-lightblade">
+                                <span data-i18n="weapon-lightblade" title="Light Blade" data-i18n-title="">Light Blade</span>
+                            </label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input class="hidden" type="radio" id="initial-weapon-choice-4" name="attr_initialMastery" value="4" />
+                            <label for="initial-weapon-choice-4" aria-label="Axe" data-i18n-aria-label="weapon-axe">
+                                <span data-i18n="weapon-axe" title="Axe" data-i18n-title="">Axe</span>
+                            </label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input class="hidden" type="radio" id="initial-weapon-choice-6" name="attr_initialMastery" value="6" />
+                            <label for="initial-weapon-choice-6" aria-label="Unarmed" data-i18n-aria-label="weapon-unarmed">
+                                <span data-i18n="weapon-unarmed" title="Unarmed" data-i18n-title="">Unarmed</span>
+                            </label>
+                        </div>
+                    </div>
                 </div>
 
+                <div class="font-small" data-i18n="weaponmastery-attacktype">Select bonus weapon mastery gained from the attack type:</div>
                 <input type="checkbox" class="hidden hider" name="attr_showAttackTypeMastery" value="1" />
-                <div class="two columns">
-                    <!-- <span class="pictos" title="Select bonus weapon mastery gained from the attack type" data-i18n-title="weaponmastery-attacktype">i</span> -->
-                    <!-- <div data-i18n="weaponmastery-attacktype">Select bonus weapon mastery gained from the attack type:</div> -->
-                    <details>
-                        <summary><span class="option" name="attr_attackTypeMastery"></span></summary>
-                        <input type="radio" class="weapon-choice-1" id="attack-type-mastery-choice-1" name="attr_attackTypeMastery" value="1" title="Light Blade" />
-                        <input type="radio" class="weapon-choice-2" id="attack-type-mastery-choice-2" name="attr_attackTypeMastery" value="2" title="Blade" />
-                        <input type="radio" class="weapon-choice-3" id="attack-type-mastery-choice-3" name="attr_attackTypeMastery" value="3" title="Polearm" />
-                        <input type="radio" class="weapon-choice-4" id="attack-type-mastery-choice-4" name="attr_attackTypeMastery" value="4" title="Axe" />
-                        <input type="radio" class="weapon-choice-5" id="attack-type-mastery-choice-5" name="attr_attackTypeMastery" value="5" title="Bow" />
-                        <input type="radio" class="weapon-choice-6" id="attack-type-mastery-choice-6" name="attr_attackTypeMastery" value="6" title="Unarmed" />
-
-                        <label class="weapon-choice-2 option" for="attack-type-mastery-choice-2" data-i18n="weapon-blade">Blade</label>
-                        <label class="weapon-choice-3 option" for="attack-type-mastery-choice-3" data-i18n="weapon-polearm">Polearm</label>
-                        <label class="weapon-choice-5 option" for="attack-type-mastery-choice-5" data-i18n="weapon-bow">Bow</label>
-                        <label class="weapon-choice-1 option" for="attack-type-mastery-choice-1" data-i18n="weapon-lightblade">Light Blade</label>
-                        <label class="weapon-choice-4 option" for="attack-type-mastery-choice-4" data-i18n="weapon-axe">Axe</label>
-                        <label class="weapon-choice-6 option" for="attack-type-mastery-choice-6" data-i18n="weapon-unarmed">Unarmed</label>
-                    </details>
+                <div class="row">
+                    <div class="segmented-control sc-slide">
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-2" id="attack-type-mastery-choice-2" name="attr_attackTypeMastery" value="2" title="Blade" />
+                            <label class="weapon-choice-2 option" for="attack-type-mastery-choice-2" data-i18n="weapon-blade">Blade</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-3" id="attack-type-mastery-choice-3" name="attr_attackTypeMastery" value="3" title="Polearm" />
+                            <label class="weapon-choice-3 option" for="attack-type-mastery-choice-3" data-i18n="weapon-polearm">Polearm</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-5" id="attack-type-mastery-choice-5" name="attr_attackTypeMastery" value="5" title="Bow" />
+                            <label class="weapon-choice-5 option" for="attack-type-mastery-choice-5" data-i18n="weapon-bow">Bow</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-1" id="attack-type-mastery-choice-1" name="attr_attackTypeMastery" value="1" title="Light Blade" />
+                            <label class="weapon-choice-1 option" for="attack-type-mastery-choice-1" data-i18n="weapon-lightblade">Light Blade</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-4" id="attack-type-mastery-choice-4" name="attr_attackTypeMastery" value="4" title="Axe" />
+                            <label class="weapon-choice-4 option" for="attack-type-mastery-choice-4" data-i18n="weapon-axe">Axe</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-6" id="attack-type-mastery-choice-6" name="attr_attackTypeMastery" value="6" title="Unarmed" />
+                            <label class="weapon-choice-6 option" for="attack-type-mastery-choice-6" data-i18n="weapon-unarmed">Unarmed</label>
+                        </div>
+                    </div>
                 </div>
 
+                <div class="font-small" data-i18n="weaponmastery-attacktype2">Select additional bonus weapon mastery gained from having the attack type twice:</div>
                 <input type="checkbox" class="hidden hider" name="attr_showSecondAttackTypeMastery" value="1" />
-                <div class="two columns">
-                    <!-- <div>
-                        <span class="pictos" title="Select additional bonus weapon mastery gained from having the attack type twice" data-i18n-title="weaponmastery-attacktype2">i</span>
-                    </div> -->
-
-                    <!-- <div data-i18n="weaponmastery-attacktype2">Select additional bonus weapon mastery gained from having the attack type twice:</div> -->
-                    <details>
-                        <summary><span class="option" name="attr_attackTypeMastery2"></span></summary>
-                        <input type="radio" class="weapon-choice-1" id="attack-type-mastery2-choice-1" name="attr_attackTypeMastery2" value="1" title="Light Blade" />
-                        <input type="radio" class="weapon-choice-2" id="attack-type-mastery2-choice-2" name="attr_attackTypeMastery2" value="2" title="Blade" />
-                        <input type="radio" class="weapon-choice-3" id="attack-type-mastery2-choice-3" name="attr_attackTypeMastery2" value="3" title="Polearm" />
-                        <input type="radio" class="weapon-choice-4" id="attack-type-mastery2-choice-4" name="attr_attackTypeMastery2" value="4" title="Axe" />
-                        <input type="radio" class="weapon-choice-5" id="attack-type-mastery2-choice-5" name="attr_attackTypeMastery2" value="5" title="Bow" />
-                        <input type="radio" class="weapon-choice-6" id="attack-type-mastery2-choice-6" name="attr_attackTypeMastery2" value="6" title="Unarmed" />
-
-                        <label class="weapon-choice-2 option" for="attack-type-mastery2-choice-2" data-i18n="weapon-blade">Blade</label>
-                        <label class="weapon-choice-3 option" for="attack-type-mastery2-choice-3" data-i18n="weapon-polearm">Polearm</label>
-                        <label class="weapon-choice-5 option" for="attack-type-mastery2-choice-5" data-i18n="weapon-bow">Bow</label>
-                        <label class="weapon-choice-1 option" for="attack-type-mastery2-choice-1" data-i18n="weapon-lightblade">Light Blade</label>
-                        <label class="weapon-choice-4 option" for="attack-type-mastery2-choice-4" data-i18n="weapon-axe">Axe</label>
-                        <label class="weapon-choice-6 option" for="attack-type-mastery2-choice-6" data-i18n="weapon-unarmed">Unarmed</label>
-                    </details>
+                <div class="row">
+                    <div class="segmented-control sc-slide">
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-2" id="attack-type-mastery2-choice-2" name="attr_attackTypeMastery2" value="2" title="Blade" />
+                            <label class="weapon-choice-2 option" for="attack-type-mastery2-choice-2" data-i18n="weapon-blade">Blade</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-3" id="attack-type-mastery2-choice-3" name="attr_attackTypeMastery2" value="3" title="Polearm" />
+                            <label class="weapon-choice-3 option" for="attack-type-mastery2-choice-3" data-i18n="weapon-polearm">Polearm</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-5" id="attack-type-mastery2-choice-5" name="attr_attackTypeMastery2" value="5" title="Bow" />
+                            <label class="weapon-choice-5 option" for="attack-type-mastery2-choice-5" data-i18n="weapon-bow">Bow</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-1" id="attack-type-mastery2-choice-1" name="attr_attackTypeMastery2" value="1" title="Light Blade" />
+                            <label class="weapon-choice-1 option" for="attack-type-mastery2-choice-1" data-i18n="weapon-lightblade">Light Blade</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-4" id="attack-type-mastery2-choice-4" name="attr_attackTypeMastery2" value="4" title="Axe" />
+                            <label class="weapon-choice-4 option" for="attack-type-mastery2-choice-4" data-i18n="weapon-axe">Axe</label>
+                        </div>
+                        <div class="two columns segmented-control-btn">
+                            <input type="radio" class="weapon-choice-6" id="attack-type-mastery2-choice-6" name="attr_attackTypeMastery2" value="6" title="Unarmed" />
+                            <label class="weapon-choice-6 option" for="attack-type-mastery2-choice-6" data-i18n="weapon-unarmed">Unarmed</label>
+                        </div>
+                    </div>
                 </div>
 
+                <div class="font-small" data-i18n="weaponmastery-noble">Select bonus weapon mastery gained from the noble class (can be the same as a previously selected weapon mastery):</div>
                 <input type="checkbox" class="hidden hider" name="attr_showWeaponGrace" value="1" />
-                <div class="two columns">
-                    <!-- <div data-i18n="weaponmastery-noble">Select bonus weapon mastery gained from the noble class (can be the same as a previously selected weapon mastery):</div> -->
-                    <details>
-                        <summary><span class="option" name="attr_weaponGrace"></span></summary>
-                        <input type="radio" class="weapon-choice-2" id="weapon-grace-choice-2" name="attr_weaponGrace" value="2" title="Blade" />
-                        <input type="radio" class="weapon-choice-3" id="weapon-grace-choice-3" name="attr_weaponGrace" value="3" title="Polearm" />
-                        <input type="radio" class="weapon-choice-5" id="weapon-grace-choice-5" name="attr_weaponGrace" value="5" title="Bow" />
-
-                        <label class="weapon-choice-2 option" for="weapon-grace-choice-2" data-i18n="weapon-blade">Blade</label>
-                        <label class="weapon-choice-3 option" for="weapon-grace-choice-3" data-i18n="weapon-polearm">Polearm</label>
-                        <label class="weapon-choice-5 option" for="weapon-grace-choice-5" data-i18n="weapon-bow">Bow</label>
-                    </details>
+                <div class="row">
+                    <div>
+                        <div class="six columns">
+                            <div class="segmented-control sc-slide">
+                                <div class="one-third column segmented-control-btn">
+                                    <input type="radio" class="weapon-choice-2" id="weapon-grace-choice-2" name="attr_weaponGrace" value="2" title="Blade" />
+                                    <label class="weapon-choice-2 option" for="weapon-grace-choice-2" data-i18n="weapon-blade">Blade</label>
+                                </div>
+                                <div class="one-third column segmented-control-btn">
+                                    <input type="radio" class="weapon-choice-3" id="weapon-grace-choice-3" name="attr_weaponGrace" value="3" title="Polearm" />
+                                    <label class="weapon-choice-3 option" for="weapon-grace-choice-3" data-i18n="weapon-polearm">Polearm</label>
+                                </div>
+                                <div class="one-third column segmented-control-btn">
+                                    <input type="radio" class="weapon-choice-5" id="weapon-grace-choice-5" name="attr_weaponGrace" value="5" title="Bow" />
+                                    <label class="weapon-choice-5 option" for="weapon-grace-choice-5" data-i18n="weapon-bow">Bow</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="six columns u-full-width"></div>
+                    </div>
                 </div>
 
+                <div class="font-small" data-i18n="weaponmastery-noble2">Select additional bonus weapon mastery gained from having the noble class twice:</div>
                 <input type="checkbox" class="hidden hider" name="attr_showSecondWeaponGrace" value="1" />
-                <div class="two columns">
-                    <!-- <div data-i18n="weaponmastery-noble2">Select additional bonus weapon mastery gained from having the noble class twice:</div> -->
-                    <details>
-                        <summary><span class="option" name="attr_weaponGrace2"></span></summary>
-                        <input type="radio" class="weapon-choice-2" id="weapon-grace2-choice-2" name="attr_weaponGrace2" value="2" title="Blade" />
-                        <input type="radio" class="weapon-choice-3" id="weapon-grace2-choice-3" name="attr_weaponGrace2" value="3" title="Polearm" />
-                        <input type="radio" class="weapon-choice-5" id="weapon-grace2-choice-5" name="attr_weaponGrace2" value="5" title="Bow" />
-
-                        <label class="weapon-choice-2 option" for="weapon-grace2-choice-2" data-i18n="weapon-blade">Blade</label>
-                        <label class="weapon-choice-3 option" for="weapon-grace2-choice-3" data-i18n="weapon-polearm">Polearm</label>
-                        <label class="weapon-choice-5 option" for="weapon-grace2-choice-5" data-i18n="weapon-bow">Bow</label>
-                    </details>
+                <div class="row">
+                    <div>
+                        <div class="six columns">
+                            <div class="segmented-control sc-slide">
+                                <div class="one-third column segmented-control-btn">
+                                    <input type="radio" class="weapon-choice-2" id="weapon-grace2-choice-2" name="attr_weaponGrace2" value="2" title="Blade" />
+                                    <label class="weapon-choice-2 option" for="weapon-grace2-choice-2" data-i18n="weapon-blade">Blade</label>
+                                </div>
+                                <div class="one-third column segmented-control-btn">
+                                    <input type="radio" class="weapon-choice-3" id="weapon-grace2-choice-3" name="attr_weaponGrace2" value="3" title="Polearm" />
+                                    <label class="weapon-choice-3 option" for="weapon-grace2-choice-3" data-i18n="weapon-polearm">Polearm</label>
+                                </div>
+                                <div class="one-third column segmented-control-btn">
+                                    <input type="radio" class="weapon-choice-5" id="weapon-grace2-choice-5" name="attr_weaponGrace2" value="5" title="Bow" />
+                                    <label class="weapon-choice-5 option" for="weapon-grace2-choice-5" data-i18n="weapon-bow">Bow</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="six columns u-full-width"></div>
+                    </div>
                 </div>
             </div>
 
@@ -708,20 +752,19 @@
         </div>
 
         <div class="tab-container" data-tab="testing">
-            <div class="segmented-control" id="sc1">
-                <input type="radio" name="sc-1" id="sc-5-1-1" checked />
-                <input type="radio" name="sc-1" id="sc-5-1-2" />
-                <input type="radio" name="sc-1" id="sc-5-1-3" />
-
-                <label for="sc-5-1-1" data-i18n-aria-label="type-attack" aria-label="Attack">
-                    <span data-i18n="type-attack">Attack</span>
-                </label>
-                <label for="sc-5-1-2" aria-label="Magic" data-i18n-aria-label="type-magic">
-                    <span data-i18n="type-magic">Magic</span>
-                </label>
-                <label for="sc-5-1-3" aria-label="Technical" data-i18n-aria-label="type-technical">
-                    <span data-i18n="type-technical">Technical</span>
-                </label>
+            <div class="segmented-control sc-orange sc-round sc-slide">
+                <div class="segmented-control-btn">
+                    <input type="radio" id="belgium" name="countries" value="belgium" checked="" />
+                    <label for="belgium">Belgium</label>
+                </div>
+                <div class="segmented-control-btn">
+                    <input type="radio" id="germany" name="countries" value="germany" />
+                    <label for="germany">Germany</label>
+                </div>
+                <div class="segmented-control-btn">
+                    <input type="radio" id="netherlands" name="countries" value="netherlands" />
+                    <label for="netherlands">Netherlands</label>
+                </div>
             </div>
         </div>
     </div>
