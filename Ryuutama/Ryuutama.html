@@ -9,6 +9,14 @@
           $20(`div[data-tab=${tab}]`).addClass("active");
         });
 
+        $20(".dropdown-content > label").on("click", (e) => {
+            const season = e.htmlAttributes["data-season"];
+            const dropdown = e.htmlAttributes["data-info"]
+
+            $20(`div[data-info=${dropdown}]`).removeClass("spring summer fall winter");
+            $20(`div[data-info=${dropdown}]`).addClass(season);
+        });
+
         on("sheet:opened change:npc_switch", function(event) {
             getAttrs(["npc_switch"], v => {
                 $20("div[data-tab=settings]").removeClass("active");
@@ -30,7 +38,7 @@
         });
     </script>
 
-    <!-- Hidden Fields -->
+    <!-- Modifier Hidden Fields -->
     <div class="hidden">
         <input type="number" name="attr_version" value="0" />
         <input type="number" name="attr_typeInitiativeMod" value="0" />
@@ -224,7 +232,67 @@
                 <div class="one-third column seasons">
                     <label class="header headerLabel" data-i18n="season">Season</label>
 
-                    <div class="season-row">
+                    <div class="dropdown">
+                        <input class="hidden" type="radio" id="season1-choice-1" name="attr_season1" value="" />
+                        <input class="hidden" type="radio" id="season1-choice-2" name="attr_season1" value="Spring" />
+                        <input class="hidden" type="radio" id="season1-choice-3" name="attr_season1" value="Summer" />
+                        <input class="hidden" type="radio" id="season1-choice-4" name="attr_season1" value="Fall" />
+                        <input class="hidden" type="radio" id="season1-choice-5" name="attr_season1" value="Winter" />
+
+                        <div class="dropbtn spring" data-info="season1"></div>
+                        <div class="dropdown-content">
+                            <label for="season1-choice-2" data-season="spring" data-info="season1">
+                                <img class="icon icon-small" src="https://i.imgur.com/5004zLn.png" alt="Spring icon" />
+                                <span data-i18n="season-spring" title="Spring" data-i18n-title="season-spring">Spring</span>
+                            </label>
+                            <label for="season1-choice-3" data-season="summer" data-info="season1">
+                                <img class="icon icon-small" src="https://i.imgur.com/ftko6xn.png" alt="Summer Icon" />
+                                <span data-i18n="season-summer" title="Summer" data-i18n-title="season-summer">Summer</span>
+                            </label>
+                            <label for="season1-choice-4" data-season="fall" data-info="season1">
+                                <img class="icon icon-small" src="https://i.imgur.com/E0RNZCf.png" alt="Fall icon" />
+                                <span data-i18n="season-fall" title="Fall" data-i18n-title="season-fall">Fall</span>
+                            </label>
+                            <label for="season1-choice-5" data-season="winter" data-info="season1">
+                                <img class="icon icon-small" src="https://i.imgur.com/GX0wdIh.png" alt="Winter icon" />
+                                <span data-i18n="season-winter" title="Winter" data-i18n-title="season-winter">Winter</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="dropdown">
+                        <input type="radio" id="season2-choice-1" name="attr_season2" value="" checked />
+                        <div class="dropbtn no-season-selected">Pick a season</div>
+                        <input type="radio" id="season2-choice-2" name="attr_season2" value="Spring" />
+                        <div class="dropbtn spring"></div>
+                        <input type="radio" id="season2-choice-3" name="attr_season2" value="Summer" />
+                        <div class="dropbtn summer"></div>
+                        <input type="radio" id="season2-choice-4" name="attr_season2" value="Fall" />
+                        <div class="dropbtn fall"></div>
+                        <input type="radio" id="season2-choice-5" name="attr_season2" value="Winter" />
+                        <div class="dropbtn winter"></div>
+
+                        <div class="dropdown-content">
+                            <label for="season2-choice-2" data-season="spring">
+                                <img class="icon icon-small" src="https://i.imgur.com/5004zLn.png" alt="Spring icon" />
+                                <span data-i18n="season-spring" title="Spring" data-i18n-title="season-spring">Spring</span>
+                            </label>
+                            <label for="season2-choice-3" data-season="summer">
+                                <img class="icon icon-small" src="https://i.imgur.com/ftko6xn.png" alt="Summer Icon" />
+                                <span data-i18n="season-summer" title="Summer" data-i18n-title="season-summer">Summer</span>
+                            </label>
+                            <label for="season2-choice-4" data-season="fall">
+                                <img class="icon icon-small" src="https://i.imgur.com/E0RNZCf.png" alt="Fall icon" />
+                                <span data-i18n="season-fall" title="Fall" data-i18n-title="season-fall">Fall</span>
+                            </label>
+                            <label for="season2-choice-5" data-season="winter">
+                                <img class="icon icon-small" src="https://i.imgur.com/GX0wdIh.png" alt="Winter icon" />
+                                <span data-i18n="season-winter" title="Winter" data-i18n-title="season-winter">Winter</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- <div class="season-row">
                         <input type="radio" id="season1-choice-1" name="attr_season1" value="" />
 
                         <input type="radio" id="season1-choice-2" name="attr_season1" value="Spring" />
@@ -234,7 +302,7 @@
 
                         <input type="radio" id="season1-choice-3" name="attr_season1" value="Summer" />
                         <label class="season-choice" for="season1-choice-3" title="Summer" data-i18n-title="season-summer">
-                            <img class="icon icon-small season-icon" src="https://icon-library.com/images/sunny-icon-png/sunny-icon-png-15.jpg" alt="Summer Icon"
+                            <img class="icon icon-small season-icon" src="https://i.imgur.com/ftko6xn.png" alt="Summer Icon"
                         /></label>
 
                         <input type="radio" id="season1-choice-4" name="attr_season1" value="Fall" />
@@ -244,11 +312,7 @@
 
                         <input type="radio" id="season1-choice-5" name="attr_season1" value="Winter" />
                         <label class="season-choice" for="season1-choice-5" title="Winter" data-i18n-title="season-winter">
-                            <img class="icon icon-small season-icon" src="https://cdn.icon-icons.com/icons2/1704/PNG/512/winter_112233.png" alt="Winter Icon" />
-                        </label>
-
-                        <label for="season1-choice-1">
-                            <span class="pictos">r</span>
+                            <img class="icon icon-small season-icon" src="https://i.imgur.com/GX0wdIh.png" alt="Winter Icon" />
                         </label>
                     </div>
 
@@ -262,7 +326,7 @@
 
                         <input type="radio" id="season2-choice-3" name="attr_season2" value="Summer" />
                         <label class="season-choice" for="season2-choice-3" title="Summer" data-i18n-title="season-summer">
-                            <img class="icon icon-small season-icon" src="https://icon-library.com/images/sunny-icon-png/sunny-icon-png-15.jpg" alt="Summer Icon"
+                            <img class="icon icon-small season-icon" src="https://i.imgur.com/ftko6xn.png" alt="Summer Icon"
                         /></label>
 
                         <input type="radio" id="season2-choice-4" name="attr_season2" value="Fall" />
@@ -272,12 +336,29 @@
 
                         <input type="radio" id="season2-choice-5" name="attr_season2" value="Winter" />
                         <label class="season-choice" for="season2-choice-5" title="Winter" data-i18n-title="season-winter">
-                            <img class="icon icon-small season-icon" src="https://cdn.icon-icons.com/icons2/1704/PNG/512/winter_112233.png" alt="Winter Icon" />
+                            <img class="icon icon-small season-icon" src="https://i.imgur.com/GX0wdIh.png" alt="Winter Icon" />
                         </label>
+                    </div> -->
 
-                        <label for="season2-choice-1">
-                            <span class="pictos">r</span>
-                        </label>
+                    <div class="row season-selector">
+                        <div class="three columns">
+                            <div>
+                                <input id="spring" type="radio" name="credit-card" value="spring" />
+                                <label class="drinkcard-cc spring" for="spring"></label>
+                            </div>
+                        </div>
+                        <div class="three columns">
+                            <input id="summer" type="radio" name="credit-card" value="summer" />
+                            <label class="drinkcard-cc summer" for="summer"></label>
+                        </div>
+                        <div class="three columns">
+                            <input id="fall" type="radio" name="credit-card" value="fall" />
+                            <label class="drinkcard-cc fall" for="fall"></label>
+                        </div>
+                        <div class="three columns">
+                            <input id="winter" type="radio" name="credit-card" value="winter" />
+                            <label class="drinkcard-cc winter" for="winter"></label>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -729,21 +810,18 @@
                     <ul>
                         <li>
                             <img class="icon icon-small" src="https://i.imgur.com/5004zLn.png" alt="Spring icon" />
-                            =>
                             <a href="https://icons-for-free.com">https://icons-for-free.com</a>
                         </li>
                         <li>
-                            <img class="icon icon-small" src="https://icon-library.com/images/sunny-icon-png/sunny-icon-png-15.jpg" alt="Summer Icon" /> =>
+                            <img class="icon icon-small" src="https://i.imgur.com/ftko6xn.png" alt="Summer Icon" /> =>
                             <a href="https://icon-library.com">https://icon-library.com</a>
                         </li>
                         <li>
                             <img class="icon icon-small" src="https://i.imgur.com/E0RNZCf.png" alt="Fall icon" />
-                            =>
                             <a href="https://www.freeiconspng.com">https://www.freeiconspng.com</a>
                         </li>
                         <li>
-                            <img class="icon icon-small" src="https://cdn.icon-icons.com/icons2/1704/PNG/512/winter_112233.png" alt="Winter icon" />
-                            =>
+                            <img class="icon icon-small" src="https://i.imgur.com/GX0wdIh.png" alt="Winter icon" />
                             <a href="https://icon-icons.com">https://icon-icons.com</a>
                         </li>
                     </ul>
@@ -752,18 +830,27 @@
         </div>
 
         <div class="tab-container" data-tab="testing">
-            <div class="segmented-control sc-orange sc-round sc-slide">
-                <div class="segmented-control-btn">
-                    <input type="radio" id="belgium" name="countries" value="belgium" checked="" />
-                    <label for="belgium">Belgium</label>
-                </div>
-                <div class="segmented-control-btn">
-                    <input type="radio" id="germany" name="countries" value="germany" />
-                    <label for="germany">Germany</label>
-                </div>
-                <div class="segmented-control-btn">
-                    <input type="radio" id="netherlands" name="countries" value="netherlands" />
-                    <label for="netherlands">Netherlands</label>
+            <div class="spring-icon"></div>
+
+            <div class="dropdown">
+                <div class="dropbtn spring-icon"></div>
+                <div class="dropdown-content">
+                    <label for="season2-choice-1">
+                        <img class="icon icon-small" src="https://i.imgur.com/5004zLn.png" alt="Spring icon" />
+                        <span>Spring</span>
+                    </label>
+                    <label for="season2-choice-2">
+                        <img class="icon icon-small" src="https://i.imgur.com/ftko6xn.png" alt="Summer Icon" />
+                        <span>Summer</span>
+                    </label>
+                    <label for="season2-choice-3">
+                        <img class="icon icon-small" src="https://i.imgur.com/E0RNZCf.png" alt="Fall icon" />
+                        <span>Fall</span>
+                    </label>
+                    <label for="season2-choice-4">
+                        <img class="icon icon-small" src="https://i.imgur.com/GX0wdIh.png" alt="Winter icon" />
+                        <span>Winter</span>
+                    </label>
                 </div>
             </div>
         </div>

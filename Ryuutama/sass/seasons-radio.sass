@@ -1,0 +1,51 @@
+.season-selector input 
+    display: none
+
+.dropbtn 
+    padding: 1.5em
+    cursor: pointer
+    background-size: contain
+    background-repeat: no-repeat
+
+.dropdown 
+    position: relative
+    display: inline-block
+
+.dropdown-content 
+    display: none
+    position: absolute
+    background-color: #f9f9f9
+    min-width: max-content
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2)
+    z-index: 10
+
+.dropdown-content label 
+    color: black
+    padding: 12px
+    text-decoration: none
+    display: flex
+    align-items: center
+
+.dropdown-content label:hover 
+    background-color: #f1f1f1
+
+.dropdown:hover .dropdown-content 
+    display: block
+
+.dropdown:hover .dropbtn 
+    background-color: #d3d3d3
+
+#season-2-choice-1:checked + .dropbtn .no-season-selected 
+    display: block
+
+#season-2-choice-2:checked + .dropbtn .spring 
+    background-image: url("https://i.imgur.com/5004zLn.png")
+
+#season-2-choice-4:checked + .dropbtn .summer 
+    background-image: url("https://i.imgur.com/ftko6xn.png")
+
+#season-2-choice-4:checked + .dropbtn .fall 
+    background-image: url("https://i.imgur.com/E0RNZCf.png")
+
+#season-2-choice-5:checked + .dropbtn .winter 
+    background-image: url("https://i.imgur.com/GX0wdIh.png")
