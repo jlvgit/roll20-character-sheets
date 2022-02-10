@@ -77,86 +77,84 @@
         <div class="tab-button" data-tab="testing">testing</div>
     </div>
 
-    <div class="player-sheet container u-full-width">
+    <div class="player-sheet u-full-width">
         <!-- Info Tab -->
         <div class="tab-container" data-tab="pc-info">
-            <div class="row">
-                <div class="five columns">
+            <div class="columns">
+                <div class="column is-4">
                     <img class="logo" src="https://raw.githubusercontent.com/Roll20/roll20-character-sheets/master/Ryuutama/images/rtlogo.svg" />
                 </div>
-                <div class="seven columns">
+                <div class="column is-8">
                     <div>
-                        <div class="row">
-                            <div class="five columns">
+                        <div class="columns">
+                            <div class="column is-6">
                                 <label data-i18n="name">Name</label>
-                                <input name="attr_character_name" data-i18n-placeholder="char-name" placeholder="Character Name" title="@{character_name}" type="text" value="" />
+                                <input class="input" name="attr_character_name" data-i18n-placeholder="char-name" placeholder="Character Name" title="@{character_name}" type="text" value="" />
                             </div>
 
-                            <div class="two columns">
+                            <div class="column is-2">
                                 <label data-i18n="age">Age</label>
-                                <input type="number" name="attr_charAge" min="1" />
+                                <input class="input" type="number" name="attr_charAge" min="1" />
                             </div>
 
-                            <div class="two columns">
+                            <div class="column is-2">
                                 <label data-i18n="level">Level</label>
-                                <input type="number" name="attr_level" value="1" min="1" />
+                                <input class="input" type="number" name="attr_level" value="1" min="1" />
                             </div>
 
-                            <div class="three columns">
+                            <div class="column is-3">
                                 <label data-i18n="exp">Experience</label>
-                                <input type="number" name="attr_exp" value="0" min="0" />
-                            </div>
-                        </div>
-
-                        <div class="row">
-                            <div class="five columns">
-                                <label data-i18n="species">Species</label>
-                                <select name="attr_species">
-                                    <option value="Human" data-i18n="human">Human</option>
-                                    <option value="Koneko Goblin" data-i18n="koneko">Koneko Goblin</option>
-                                </select>
-                            </div>
-                            <div class="seven columns">
-                                <label data-i18n="gender">Gender</label>
-                                <input type="text" name="attr_charGender" />
+                                <input class="input" type="number" name="attr_exp" value="0" min="0" />
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <div class="container u-full-width">
-                <div class="row">
-                    <div class="three columns">
-                        <label class="header attrLabel" data-i18n="personalitem">Personal Item</label>
-                        <input type="text" name="attr_personalItem" />
-                    </div>
-                    <div class="nine columns">
-                        <label class="header attrLabel" data-i18n="partyrole">Party Role</label>
-                        <select name="attr_role" data-i18n-list="role-list">
-                            <option value=""></option>
-                            <option value="Journal Keeper" data-i18n-list-item="role-journalkeeper" data-i18n="role-journalkeeper">Journal Keeper</option>
-                            <option value="Leader" data-i18n-list-item="role-leader" data-i18n="role-leader">Leader</option>
-                            <option value="Mapper" data-i18n-list-item="role-mapper" data-i18n="role-mapper">Mapper</option>
-                            <option value="Quartermaster" data-i18n-list-item="role-quartermaster" data-i18n="role-quartermaster">Quartermaster</option>
-                        </select>
-                    </div>
+            <div class="columns">
+                <div class="column is-one-quarter">
+                    <label data-i18n="species">Species</label>
+                    <select class="input" name="attr_species">
+                        <option value="Human" data-i18n="human">Human</option>
+                        <option value="Koneko Goblin" data-i18n="koneko">Koneko Goblin</option>
+                    </select>
                 </div>
 
-                <div class="row">
-                    <label class="header attrLabel" data-i18n="appearance">Image Color/Appearance</label>
-                    <textarea name="attr_charAppearance"></textarea>
+                <div class="column is-one-quarter">
+                    <label data-i18n="gender">Gender</label>
+                    <input class="input" type="text" name="attr_charGender" />
                 </div>
 
-                <div class="row">
-                    <label class="header attrLabel" data-i18n="hometown">Hometown/Reason for Travel</label>
-                    <textarea name="attr_charHometown"></textarea>
+                <div class="column is-one-quarter">
+                    <label data-i18n="partyrole">Party Role</label>
+                    <select class="input" name="attr_role" data-i18n-list="role-list">
+                        <option value=""></option>
+                        <option value="Journal Keeper" data-i18n-list-item="role-journalkeeper" data-i18n="role-journalkeeper">Journal Keeper</option>
+                        <option value="Leader" data-i18n-list-item="role-leader" data-i18n="role-leader">Leader</option>
+                        <option value="Mapper" data-i18n-list-item="role-mapper" data-i18n="role-mapper">Mapper</option>
+                        <option value="Quartermaster" data-i18n-list-item="role-quartermaster" data-i18n="role-quartermaster">Quartermaster</option>
+                    </select>
                 </div>
 
-                <div class="row">
-                    <label class="header attrLabel" data-i18n="notes">Notes</label>
-                    <textarea name="attr_charNotes"></textarea>
+                <div class="column is-one-quarter">
+                    <label data-i18n="personalitem">Personal Item</label>
+                    <input class="input" type="text" name="attr_personalItem" />
                 </div>
+            </div>
+
+            <div class="columns is-flex-direction-column">
+                <label data-i18n="appearance">Image Color/Appearance</label>
+                <textarea class="input" name="attr_charAppearance"></textarea>
+            </div>
+
+            <div class="columns is-flex-direction-column">
+                <label data-i18n="hometown">Hometown/Reason for Travel</label>
+                <textarea class="input" name="attr_charHometown"></textarea>
+            </div>
+
+            <div class="columns is-flex-direction-column">
+                <label data-i18n="notes">Notes</label>
+                <textarea class="input" name="attr_charNotes"></textarea>
             </div>
         </div>
 
